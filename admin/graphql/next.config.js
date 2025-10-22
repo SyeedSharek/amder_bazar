@@ -24,8 +24,11 @@ module.exports = withPWA({
       'picsum.photos',
       'pickbazarlaravel.s3.ap-southeast-1.amazonaws.com',
       'lh3.googleusercontent.com',
+      'pickbazar-sail.test',
     ],
   },
+
+
 
   webpack(config, options) {
     config.module.rules.push({
