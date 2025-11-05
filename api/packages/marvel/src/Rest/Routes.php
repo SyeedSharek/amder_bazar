@@ -131,6 +131,7 @@ Route::apiResource('shops', ShopController::class, [
 Route::apiResource('settings', SettingsController::class, [
     'only' => ['index'],
 ]);
+
 Route::apiResource('reviews', ReviewController::class, [
     'only' => ['index', 'show'],
 ]);

@@ -77,6 +77,7 @@ class SettingsSeeder extends Seeder
                 'guestCheckout' => true,
                 'useAi' => false,
                 'defaultAi' => 'openai',
+                'language' => 'en',
                 'maxShopDistance' => 1000
             ]),
             'created_at' => '2021-03-24 15:30:18',

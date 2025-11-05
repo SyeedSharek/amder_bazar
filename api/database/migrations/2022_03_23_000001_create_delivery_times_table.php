@@ -14,7 +14,7 @@ return new class extends Migration
             $table->string('slug');
             $table->string('icon');
             $table->text('description')->nullable();
-            $table->string('language')->default(DEFAULT_LANGUAGE);
+            $table->string('language')->default('en');
             $table->timestamps();
         });
     }

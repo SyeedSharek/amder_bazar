@@ -14,7 +14,7 @@ return new class extends Migration
             $table->unsignedBigInteger('item_id'); // this is the translated item id
             $table->unsignedBigInteger('translation_item_id')->nullable(); // this is the main element id
             $table->string('language_code');
-            $table->string('source_language_code')->default(DEFAULT_LANGUAGE);
+            $table->string('source_language_code')->default(env('DEFAULT_LANGUAGE', 'en'));
             $table->timestamps();
         });
     }
